@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 460" fill="none" stroke="#24241f" stroke-linejoin="round">
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".85" fill="#bfbdb4" stroke="none"/></pattern>
+<pattern id="mesh" width="40" height="20" patternUnits="userSpaceOnUse"><path d="M0 10L20 0 40 10 20 20Z" stroke-width=".55"/></pattern>
+<pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M1 0V4"/></pattern>
+<path id="face" d="M80 140L260 50 440 140 260 230Z"/>
+<g id="plate" stroke-width="1.6"><path fill="#faf9f4" d="M80 140v16l180 90 180-90v-16Z"/><path fill="url(#hatch)" d="M260 230v16l180-90v-16Z"/><use href="#face" fill="#faf9f4"/></g>
+<path id="plus" d="M-5 0H5M0-5V5"/>
+</defs>
+<path fill="url(#dots)" stroke="none" d="M0 0H520V460H0Z"/>
+<use href="#plus" x="40" y="40"/><use href="#plus" x="488" y="40"/><use href="#plus" x="40" y="424"/><use href="#plus" x="488" y="424"/>
+<path stroke-dasharray="4 5" d="M20 110L500 350M500 110L20 350M260 12V450M80 99V364M440 99V364"/>
+<use href="#face" y="195" fill="url(#mesh)" stroke="none"/>
+<use href="#plate" y="170"/><use href="#face" y="170" fill="url(#mesh)"/>
+<use href="#plate" y="85"/><use href="#face" y="85" fill="#ff5c24" stroke-width="2"/>
+<path d="M80 225v16l180 90v-16Z" fill="#ff5c24"/>
+<path stroke-dasharray="4 4" d="M120 120V330M400 120V330M260 226V401"/>
+<use href="#plate"/>
+<path d="M100 140L260 60 420 140 260 220Z" stroke-dasharray="3 4"/>
+<g transform="matrix(1 .5 -1 .5 260 140)" stroke-width="8"><path d="M-22-23L-47 0-22 23M22-23L47 0 22 23M9-32L-9 32"/></g>
+<g fill="#ff5c24"><circle cx="120" cy="140" r="4"/><circle cx="400" cy="140" r="4"/><circle cx="260" cy="70" r="4"/><circle cx="260" cy="210" r="4"/></g>
+</svg>
